@@ -5,12 +5,18 @@
 ## 1. 画面ごとにissueを立てる
 - 画面キャプチャ
 - zeplinのURL
+- 画像の素材のフォルダのURL
 
 ## 2. デザイン案はzeplinで共有
-- 
-## 3. 進捗管理はtrelloで行う
+[HANABITASK_Zeplin](https://app.zeplin.io/project/5c84b83581dd82047411d2c9/dashboard)
 
-## 4. デザインについて相談があるときはgithubにあげる
+## 3. 進捗管理はtrelloで行う
+[HANABITASK_Trello](https://trello.com/b/HqeLj1Nk/hanabitask)
+
+## 4. 素材はGoogleドライブであげる
+[HANABITASK_GoogleDrive](https://drive.google.com/drive/folders/10WgWKHJJ8T78IHyRiF9J00z0tjGakMNE)
+
+## 5. デザインについて相談があるときはgithubにあげる
 - trelloにもカードを作る 
   タイトル:issueのタイトル  
   詳細:issueのURL
