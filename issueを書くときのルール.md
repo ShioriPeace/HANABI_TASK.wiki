@@ -17,7 +17,7 @@
 [HANABITASK_GoogleDrive](https://drive.google.com/drive/folders/10WgWKHJJ8T78IHyRiF9J00z0tjGakMNE)
 
 ## 5. デザインについて相談があるときはgithubにあげる
-- trelloにもカードを作る 
+- trelloにもカードを作る  
   タイトル:issueのタイトル  
   詳細:issueのURL
 
